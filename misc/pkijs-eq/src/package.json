@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^4.22.1",
     "multer": "^1.4.5-lts.1",
     "patch-package": "^8.0.0",
     "pkijs": "^3.0.16"
